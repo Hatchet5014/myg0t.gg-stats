@@ -1,19 +1,19 @@
 {
-  "updated_at": "2027-01-01T13:00:36.621Z",
+  "updated_at": "2027-01-01T14:00:36.632Z",
   "stats": {
     "hour": {
-      "requests": 26,
-      "bytes": 127845,
-      "threats": 2
+      "requests": 18,
+      "bytes": 98345,
+      "threats": 0
     },
     "day": {
-      "requests": 645,
-      "bytes": 3641041,
-      "threats": 14
+      "requests": 610,
+      "bytes": 3620081,
+      "threats": 12
     },
     "month": {
-      "requests": 207978,
-      "bytes": 1174122739,
+      "requests": 207996,
+      "bytes": 1174221084,
       "threats": 273
     }
   }
